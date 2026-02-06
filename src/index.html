@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko-KR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>유틸리티 퍼스트 — Tailwind CSS</title>
+    <link rel="icon" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./styles/output.css" />
+  </head>
+  <!-- 본문에 48px 여백 지정 -->
+  <body class="m-12">
+    <!-- 제목 영역의 텍스트를 가운데 정렬, 글자 크기 및 굵기 변경, figure 요소와 사이 여백을 20px로 설정 -->
+    <h1 class="text-center text-3xl font-bold mb-5">
+      유틸리티 퍼스트 - Tailwind CSS
+    </h1>
+    <!-- figure 요소를 플렉스 컨테이너로 설정, 방향은 컬럼, 갭은 10px, 교차축 가운데 정렬, 안쪽 여백으로 16px 지정 -->
+    <figure class="bg-amber-300 flex flex-col gap-2.5 items-center p-4">
+      <!-- img 요소의 가로 크기를 50%로 설정 -->
+      <img
+        class="w-1/2"
+        src="./assets/tailwind-text-logo.svg"
+        alt="Tailwind CSS"
+      />
+      <!-- figcaption은 글자 굵기를 bold로 설정 -->
+      <figcaption class="font-bold">텍스트 로고</figcaption>
+    </figure>
+  </body>
+</html>
